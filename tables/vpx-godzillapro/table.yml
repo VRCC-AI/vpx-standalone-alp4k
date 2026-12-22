@@ -1,0 +1,22 @@
+---
+backglassAuthorsOverride:
+  - "Wildman"
+backglassChecksum: "8C6F8897F695DFA6315D33C015A6EC4D"
+# yamllint disable-line rule:line-length
+backglassImageOverride: "https://vpuniverse.com/screenshots/monthly_2026_12/GodzillaPro(Stern2021).png.ba7dc1777863f852bd1a37deb782cec3.png"
+backglassNotes: "Download 'Godzilla Pro (Stern 2021).rar'"
+backglassUrlOverride: "https://vpuniverse.com/files/file/33800-godzilla-pro-stern-2021-b2s-pro/"
+fps: 60
+romBundled: true
+romChecksum: "15C35FD7C6B89930423C5D67A2C2149F"
+romNotes: "Download 'Godzilla Pro – v1.17.0'"
+romUrlOverride: "https://www.sternpinball.com/support/sd-cards/"
+romVersionOverride: "godzilla_pro-1_17_0_spike2.Release.8G.sdcard.raw"
+tableNameOverride: "Godzilla (Pro)"
+tableVPSId: "SE4QBZ9_qI"
+tagline: "The damage to the city is astronomical..."
+testers:
+  - "Wraith"
+  - "Miku"
+vpxChecksum: "B7929B0D42E966DFB4ADAF9263DB7108"
+vpxVPSId: "Sk54HREUHE"
